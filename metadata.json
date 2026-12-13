@@ -1,0 +1,8 @@
+{
+  "name": "Remix E-commerce Landing Page",
+  "description": "E-commerce demo landing page for a fictional water bottle brand with immersive photography",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
